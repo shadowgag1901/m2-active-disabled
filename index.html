@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Active & Disabled</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+
+    /* ===== :active — while being clicked ===== */
+    button {
+      padding: 12px 28px; font-size: 16px;
+      background: #3498db; color: white;
+      border: none; border-radius: 6px; cursor: pointer;
+      transition: 0.1s;
+    }
+    button:active {
+      background: #e74c3c;
+      transform: scale(0.95);
+    }
+
+    /* ===== :disabled — when element is disabled ===== */
+    button:disabled {
+      background: #bdc3c7;
+      color: #7f8c8d;
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+
+    /* input:active */
+    input {
+      padding: 8px; font-size: 16px;
+      border: 2px solid #ccc; border-radius: 4px;
+      transition: 0.15s;
+    }
+    input:active {
+      border-color: #3498db;
+      outline: none;
+    }
+    input:disabled {
+      background: #ecf0f1;
+      border-color: #ddd;
+    }
+
+    /* link :active */
+    a { color: #3498db; text-decoration: none; font-size: 18px; }
+    a:active { color: #e74c3c; }
+
+    /* div demo */
+    .press-box {
+      width: 120px; padding: 25px; background: #2ecc71;
+      color: white; text-align: center; border-radius: 8px;
+      user-select: none; transition: 0.1s;
+    }
+    .press-box:active {
+      background: #27ae60;
+      transform: scale(0.93);
+    }
+  </style>
+</head>
+<body>
+
+  <h2>:active — while clicking</h2>
+  <p><button>Click & hold me</button></p>
+  <p><input type="text" value="Click in this input"></p>
+  <p><a href="#">Click this link</a></p>
+  <div class="press-box">Press me!</div>
+
+  <h2 style="margin-top:30px;">:disabled — greyed out</h2>
+  <p><button disabled>Disabled button</button></p>
+  <p><input type="text" value="Disabled input" disabled></p>
+
+</body>
+</html>
